@@ -277,8 +277,8 @@ In strict compliance with open-source and regulatory boundaries, proprietary mac
 ## 🤝 DBERT AI Internship Program
 
 This platform is developed as a flagship capstone for the **DBERT AI Internship Program**.
-- **Official Portal**: [https://internship.dbert.online](https://internship.dbert.online)
-- **Organization**: [https://dbert.online](https://dbert.online)
+- **Official Portal**: [https://lms.dbert.in](https://lms.dbert.in)
+- **Organization**: [https://dbert.in](https://dbert.in)
 - **Domain**: Quantitative Finance, Financial Engineering & Full-Stack Data Analytics
 
 ---
